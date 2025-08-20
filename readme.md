@@ -1,4 +1,5 @@
 # REST CSV MCP Server
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/JordanDalton/RestCsvMcpServer)](https://archestra.ai/mcp-catalog/jordandalton__restcsvmcpserver)
 
 This was generated using [mcpgen](https://mcpgen.jordandalton.com/).
 
