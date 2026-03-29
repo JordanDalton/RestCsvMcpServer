@@ -33,3 +33,8 @@ If all things go well, this will produce an output similar to this:
 ## Sharing
 
 If you have found value in this service please share it on social media. You can tag me [@jordandalton](https://x.com/jordankdalton) on X, or [jdcarnivore](https://www.reddit.com/user/jdcarnivore) on Reddit.
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/jordandalton-restcsv-mcp-server).
+
